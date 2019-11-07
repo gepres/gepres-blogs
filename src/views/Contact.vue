@@ -1,0 +1,129 @@
+<template>
+  <div class="about" style="background:#fff;">
+    <Banner image="guitarra-2" />
+    <v-container>
+      <h1 class="display-1 text-center my-6" data-aos="zoom-in">Contacto</h1>
+      <v-row>
+        <v-col cols="12" class="justify-center d-flex">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3870.218990327048!2d-75.73070682843846!3d-14.064241910104593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9110e2bdae3019ad%3A0xdc8edaf0195e4c53!2sPlaza%20de%20Armas%20de%20Ica%2C%20Ica%2011001!5e0!3m2!1ses-419!2spe!4v1571792815085!5m2!1ses-419!2spe" width="90%" height="400" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+        </v-col>
+        <v-col class="content">
+          <h3 class="headline mt-5" data-aos="zoom-in">Contactame...</h3>
+          <v-row>
+            <v-col cols="12" xs="12" sm="12" md="6">
+            <v-form  ref="form" v-model="valid" lazy-validation>
+              <v-row>
+                <v-col cols="12" xs="12"  sm="12" md="6" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                 <v-text-field
+                   v-model="name"
+                    label="Nombre"
+                    outlined
+                    hide-details
+                    required
+                  ></v-text-field>  
+                </v-col>
+                <v-col cols="12" xs="12" sm="12"  md="6" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                  <v-text-field
+                    v-model="email"
+                    label="Correo"
+                    outlined
+                    hide-details
+                    required
+                  ></v-text-field>
+                </v-col>
+                <v-col cols="12" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                  <v-text-field
+                    v-model="asunto"
+                    label="Asunto"
+                    outlined
+                   hide-details
+                    required
+                  ></v-text-field>
+                </v-col>
+                <v-col cols="12" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                  <v-textarea
+                    v-model="message"
+                    label="Mensaje"
+                    auto-grow
+                    outlined
+                    hide-details
+                    required
+                  ></v-textarea>
+                </v-col>
+                <v-col cols="12" class="justify-end d-flex" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                  <v-btn outlined :disabled="!valid" color="indigo">Enviar</v-btn>
+                </v-col>
+              </v-row>
+            </v-form>
+          </v-col>
+          <v-col class="infor" cols="12" sm="12" md="6">
+            <div class="infor-content" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
+              <span><i class="fas fa-home"></i></span>
+              <div>
+                <h4 class="subtitle-1">Ica - Perú</h4>
+                <p class="caption">La tinguiña</p>
+              </div>
+            </div>
+            <div class="infor-content" data-aos="fade-left">
+              <span><i class="fas fa-mobile-alt"></i></span>
+              <div>
+                <h4 class="subtitle-1">945 335 795</h4>
+                <p class="caption">Horario</p>
+              </div>
+            </div>
+            <div class="infor-content" data-aos="fade-left">
+              <span><i class="fas fa-envelope"></i></span>
+              <div>
+                <h4 class="subtitle-1">genaropretill@gmail.com</h4>
+                <p class="caption">Consultas</p>
+              </div>
+            </div>
+          </v-col>
+          </v-row>  
+        </v-col>
+      </v-row>
+    </v-container>
+  </div>
+</template>
+
+<script>
+  import Banner from '@/components/BannerBlog';
+  export default {
+    name:'contact',
+    components:{Banner},
+    data(){
+      return {
+        valid: true,
+        name:'',
+        email:'',
+        asunto:'',
+        message:'',
+      }
+    }
+  }
+</script>
+
+<style lang="scss" scoped>
+.infor{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 20%;
+  &-content{
+    display: flex;
+    margin-bottom: 1.5rem;
+    & span{
+      margin-right: 1rem;
+      width: 40px;
+      text-align: center;
+      & i {
+        font-size: 1.8rem;
+        color:#BDBDBD;
+      }
+    }
+    & p {
+      color:#757575;
+    }
+  }
+}
+</style>
