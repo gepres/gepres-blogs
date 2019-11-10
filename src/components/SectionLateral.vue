@@ -1,5 +1,6 @@
 <template>
-  <div class="aside-popular animated fadeInRight delay-1s">
+  <div class="aside-popular">
+    <!-- animated fadeInRight delay-1s -->
     <v-col cols="12" class="text-center">
       <p class="font-weight-bold mb-0">Posts populares</p>
     </v-col>
