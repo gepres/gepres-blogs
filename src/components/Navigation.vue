@@ -29,7 +29,7 @@
          <v-btn to="/login" text v-show="this.$store.state.showLogin" class="white--text">
           Ingresar
         </v-btn>
-        <v-btn to="/login" text v-show="!this.$store.state.showLogin" @click="salir" class="white--text">
+        <v-btn to="/login"  outlined large fab color="white" v-show="!this.$store.state.showLogin" @click="salir" class="white--text">
           salir
         </v-btn>
       </v-toolbar-items>

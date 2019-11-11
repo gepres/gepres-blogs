@@ -13,7 +13,7 @@
             <v-col cols="12" xs="12" sm="12" md="6">
             <v-form  ref="form" v-model="valid" lazy-validation>
               <v-row>
-                <v-col cols="12" xs="12"  sm="12" md="6" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                <v-col cols="12" xs="12"  sm="12" md="6" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                  <v-text-field
                    v-model="name"
                     label="Nombre"
@@ -22,7 +22,7 @@
                     required
                   ></v-text-field>  
                 </v-col>
-                <v-col cols="12" xs="12" sm="12"  md="6" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                <v-col cols="12" xs="12" sm="12"  md="6" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-text-field
                     v-model="email"
                     label="Correo"
@@ -31,7 +31,7 @@
                     required
                   ></v-text-field>
                 </v-col>
-                <v-col cols="12" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                <v-col cols="12" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-text-field
                     v-model="asunto"
                     label="Asunto"
@@ -40,7 +40,7 @@
                     required
                   ></v-text-field>
                 </v-col>
-                <v-col cols="12" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+                <v-col cols="12" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-textarea
                     v-model="message"
                     label="Mensaje"
@@ -50,14 +50,14 @@
                     required
                   ></v-textarea>
                 </v-col>
-                <v-col cols="12" class="justify-end d-flex" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
-                  <v-btn outlined :disabled="!valid" color="indigo">Enviar</v-btn>
+                <v-col cols="12" class="justify-end d-flex" data-aos="fade-right"  data-aos-easing="ease-in-sine">
+                  <v-btn outlined :disabled="!valid" class="btn-submit">Enviar</v-btn>
                 </v-col>
               </v-row>
             </v-form>
           </v-col>
           <v-col class="infor" cols="12" sm="12" md="6">
-            <div class="infor-content" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
+            <div class="infor-content" data-aos="fade-left"  data-aos-easing="ease-in-sine">
               <span><i class="fas fa-home"></i></span>
               <div>
                 <h4 class="subtitle-1">Ica - Perú</h4>
@@ -125,5 +125,41 @@
       color:#757575;
     }
   }
+}
+.btn-submit{
+  color:#2F1640 !important;
+}
+</style>
+<style lang="scss">
+[data-aos=zoom-in]{
+  @media screen and (max-width:900px){
+    transform:none !important;
+  }
+  
+  }
+[data-aos=fade-left]{
+  @media screen and (max-width:900px){
+    transform:none;
+  }
+  
+}
+[data-aos=fade-right]{
+  @media screen and (max-width:900px){
+    transform:none !important;
+  }
+  
+  }
+body[data-aos-easing="ease-in-sine"] [data-aos], [data-aos][data-aos][data-aos-easing="ease-in-sine"]{
+  @media screen and (max-width:900px){
+    transition-timing-function:none !important;
+  }
+  
+
+}
+[data-aos^='fade'][data-aos^='fade']{
+  @media screen and (max-width:900px){
+    opacity: 1;
+  }
+  
 }
 </style>

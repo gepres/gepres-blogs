@@ -1,5 +1,5 @@
 <template>
-  <div class="aside-popular">
+  <div class="aside-popular animated fadeInRight delay-1s">
     <!-- animated fadeInRight delay-1s -->
     <v-col cols="12" class="text-center">
       <p class="font-weight-bold mb-0">Posts populares</p>
@@ -97,6 +97,29 @@ import {mapState} from 'vuex';
   }
   & a{
     color:#2F1640;
+  }
+}
+
+.animated{
+   @media screen and (max-width:900px){
+         -webkit-animation-duration: 0;
+  animation-duration: 0;
+  -webkit-animation-fill-mode: none;
+  animation-fill-mode: none;
+   }
+}
+
+.animated.delay-1s{
+  @media screen and (max-width:900px){
+    -webkit-animation-delay: none;
+    animation-delay: none;
+  }
+}
+
+.fadeInRight{
+  @media screen and (max-width:900px){
+    -webkit-animation-name: none;
+    animation-name: none;
   }
 }
 </style>

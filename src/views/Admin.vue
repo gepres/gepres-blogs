@@ -95,7 +95,7 @@
           </v-toolbar>
         </template>
         <template v-slot:item.views="{ item }">
-          <v-chip v-if="item.show === true" color="green" class="ma-2">
+          <v-chip v-if="item.show === true" text-color="white" color="green" class="ma-2">
             <v-avatar left>
               <i class="fas fa-eye"></i>
             </v-avatar>

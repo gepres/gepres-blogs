@@ -69,4 +69,25 @@ main{
     }
   }
 }
+[data-aos=fade-up]{
+  @media screen and (max-width:900px){
+    transform:none;
+  }
+  
+  }
+[data-aos=zoom-in]{
+  @media screen and (max-width:900px){
+  transform:none;
+  }
+  
+  }
+
+</style>
+<style lang="scss">
+body[data-aos-delay='1000'] [data-aos], [data-aos][data-aos][data-aos-delay='1000']{
+  @media screen and (max-width:900px){
+    transition: delay 0s !important;
+  transition-duration:0s !important;
+  }  
+  }
 </style>

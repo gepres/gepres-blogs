@@ -42,6 +42,14 @@ const router = new Router({
       }
     },
     {
+      path: '/dash',
+      name: 'dash',
+      component: () => import( /* webpackChunkName: "dash" */ './views/Dash.vue'),
+      meta: {
+        autentificado: true
+      }
+    },
+    {
       path: '/login',
       name: 'login',
       component: () => import( /* webpackChunkName: "login" */ './views/Login.vue')
