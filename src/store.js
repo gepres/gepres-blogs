@@ -8,7 +8,7 @@ export default new Vuex.Store({
       blogs: [],
       views:[],
       categories:[],
-    baseURL: 'http://localhost:3000',
+      baseURL: ' https://blogs-example.herokuapp.com',
       showAdmin:false,
       showLogin:true
     },
@@ -44,17 +44,13 @@ export default new Vuex.Store({
       async cargarDatosViews({
         commit
       }) {
-        await Vue.axios.get(`${this.state.baseURL}/api/blogs/views`, {
-          mode: 'no-cors'
-        })
+        await Vue.axios.get(`${this.state.baseURL}/api/blogs/views`)
           .then(res => {
             commit('resultadoBlogsViews', res.data)
           })
       },
       async cargarCategorias({ commit }) {
-        await Vue.axios.get(`${this.state.baseURL}/api/category`, {
-          mode: 'no-cors'
-        })
+        await Vue.axios.get(`${this.state.baseURL}/api/category`)
           .then(res => {
             commit('resultadoCategory', res.data)
           })

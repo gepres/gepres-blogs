@@ -50,6 +50,7 @@ color:#2F1640;
   justify-content: space-between;
   & p {
     margin: 0;
+    width: 85%;
     @media screen and (max-width:600px){
     width: 65%;
     font-size: 18px;

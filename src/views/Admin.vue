@@ -32,6 +32,7 @@
               inset
               vertical
             ></v-divider>
+            <v-btn text to="/dash">Dash</v-btn>
             <div class="flex-grow-1"></div>
             <v-btn color="primary" @click="modalCreate()" dark class="mb-2">Nuevo Blog</v-btn>
             <v-dialog v-model="dialogEdit" max-width="600px">
@@ -369,10 +370,12 @@
         this.dialogDelete = true
       },
       deleteItem () {
-        this.axios.delete(`${this.$store.state.baseURL}/api/blogs/`+this.editedItem._id)
+        this.axios.delete(`${this.$store.state.baseURL}/api/blogs/`+this.editedItem._id,{
+          headers: { token: localStorage.getItem('token')}
+          })
           .then(res => {
             this.obtenerDatos()
-            console.log('blog Eliminado');
+            // console.log('blog Eliminado');
             this.dialogDelete = false
           })
       },
@@ -397,14 +400,15 @@
         formData.append('show',this.post.show)
         formData.append('date',Date.now())
         if(this.post.title !== '' && this.post.author !== '' && this.post.description !== '' && this.seletedFileName !== '' && this.post.content !== '' && this.post.category !== ''){
-           await this.axios.post(`${this.$store.state.baseURL}/api/blogs`,formData,{
+           await this.axios.post(`${this.$store.state.baseURL}/api/blogs`,formData,{ 
+              headers: { token: localStorage.getItem('token')},
               onUploadProgress: function( progressEvent ) {
                 this.uploadValue = parseInt( Math.round( ( progressEvent.loaded * 100 ) / progressEvent.total ) );
               }.bind(this)
             })
               .then(res => {
                 this.obtenerDatos()
-                console.log('blog agregado')
+                // console.log('blog agregado')
                 this.post.title = '',
                 this.post.author = 'Genaro Pretill',
                 this.post.link = '',
@@ -438,10 +442,12 @@
           content:this.editedItem.content,
           category:this.editedItem.category,
           show:this.editedItem.show
+          },{
+          headers: { token: localStorage.getItem('token')}
           })
             .then(res => {
               this.obtenerDatos()
-              console.log('blog actualzado');
+              // console.log('blog actualzado');
             })
             .catch(function (error) {
               console.log(error);

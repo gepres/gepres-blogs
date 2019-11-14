@@ -3,11 +3,19 @@
 
 [hosting en firebase](https://gepres-blogs.web.app/)
 
-* vuetify
-* vuex
+**Realizado:**
+* Vue.js
+* Vuetify
+* Vuex
+* Autentificación JWT
+* backend [repositorio del backend](https://github.com/gepres/blogs-servidor-example):
+  * Express.js
+  * MongoDB
+  * Cloudinary
+  * JWT
 
 
-**admin**
+**admin test**
 * user - test1@test.com
 * pass - 123456
 

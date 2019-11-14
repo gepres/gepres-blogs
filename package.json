@@ -11,6 +11,7 @@
     "@babel/polyfill": "^7.4.4",
     "@ckeditor/ckeditor5-build-classic": "^12.4.0",
     "@ckeditor/ckeditor5-vue": "^1.0.0",
+    "alertify.js": "^1.0.12",
     "animate.css": "^3.7.2",
     "aos": "^2.3.4",
     "axios": "^0.19.0",
