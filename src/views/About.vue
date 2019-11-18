@@ -11,7 +11,7 @@
       </div>
       <div class="content-text">
         <p data-aos="fade-up" data-aos-delay="1000">soy imprudente al psar la pista<br>como el panetón con la mano<br>Me pongo las medias al revés<br>imagino palabras todo el tiempo<br>y canto por la calle todo el tiempo<br>odio la sopa caliente en verano<br>y en invierno también<br>el olor a figuras nuevas<br>tomar de vez en cuando un buen licor<br>Detesto la impuntualidad<br>y venero el desorden<br>Me gusta caminar por ese murito de las veredas<br>Y besar la frente de mi madre<br>Pero sobre todo me gustan las cosas simples<br>Evitar las colas<br>Gritar de alegría<br>y callarme si puedo herir a alguien<br>Cantar en inglés sin tener ni puta idea<br>y salir corriendo sin saber a donde</p>
-        <span data-aos="zoom-in" data-aos-delay="1000">" Yo quiero todo y todo no es suficiente cuando se tiene ganas "</span>
+        <span data-aos="zoom-in" data-aos-delay="1000">"No pido demasiado, pido todo. Y "todo" nunca es mucho cuando hay ganas"</span>
         <p data-aos="fade-up" data-aos-delay="1000">Me gustan esas pequeñas cosas que te da la vida pero por sobré todo<br>- aquí diría que me gustas tú-<br>Me gustaría invitarte a compartirlo<br>que tú me compartas tu lista de gustos y disgustos (por así decirlo)<br>Y construyamos algo<br>No sé<br>ALGO<br>como de mampostería .</p>
       </div>
     </main>

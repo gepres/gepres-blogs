@@ -21,6 +21,7 @@
                 :rules="passwordRules"
                 label="Contraseña"
                 required
+                @keyup.enter="login"
               ></v-text-field>
 
               <div class="content-btn">
