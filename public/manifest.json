@@ -1,6 +1,10 @@
 {
-  "name": " ",
+  "name": "GepresBlogs",
   "short_name": "GepresBlogs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2F1640",
+  "theme_color": "#2F1640",
   "icons": [
       {
         "src": "./img/icons/icon-72x72.png",
@@ -37,9 +41,5 @@
         "sizes": "512x512",
         "type": "image/png"
       }
-  ],
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#2F1640",
-  "theme_color": "#2F1640"
+  ]
 }

@@ -1,7 +1,7 @@
 <template>
   <div class="hover07">
     <figure class="banner">
-      <v-parallax class="img" :src="require('@/assets/images/hada.jpg')">
+      <v-parallax class="img" :src="require('@/assets/images/portada2.png')">
       </v-parallax>
       <div class="title-parallax">
         <p data-aos="zoom-in" data-aos-delay="1000">4 años y 8 meses</p>
@@ -25,8 +25,16 @@ figure {
   position: relative;
 }
 .img{
+  // transform: translate(-50%, 200px);
    @media screen and (max-width:960px){
      height: 250px !important;
+
+   }
+}
+.v-parallax__image{
+  @media screen and (max-width:960px){
+     transform:none !important;
+     max-height: 100% !important;
    }
 }
 .hover07 figure .img {

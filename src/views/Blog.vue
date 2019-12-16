@@ -4,7 +4,7 @@
       <v-container class="header-container">
         <v-row class="header">
           <v-col cols="12" xs="12" sm="12" md="5" lg="5" class="header-option">
-            <v-col cols="auto" class="header-info animated fadeInLeft delay-1s">
+            <v-col cols="auto" class="header-info animated fadeInLeft delay-1s" :class="getRandomColor">
             <span class="header-info__category font-weight-light body-2">{{post.category.name}}</span>
             <h2 class="header-info__title display-1 font-weight-bold mb-2">{{post.title}}</h2>
             <span class="header-info__date body-2 mb-3 grey--text text--darken-1">{{post.date | momentDate}}</span>
@@ -90,6 +90,13 @@ const moment = require('moment');
         let urlId= this.$route.params.id
         return urlName+urlId
       },
+      getRandomColor(){
+          const colors = ['color1', 'color2', 'color3','color4','color5','color6','color7','color8','color9','color10','color11','color12']
+          // Conseguimos un índice de forma aleatoria dentro de los límites del arreglo
+          let randomColor = Math.round(Math.random() * (colors.length - 1))
+          // Obtenemos un color aleatorio
+          return colors[randomColor]
+      }
     },
     filters:{
       momentDate: function (value) {
@@ -221,6 +228,80 @@ const moment = require('moment');
         text-decoration:underline;
       }
     }
+  }
+}
+</style>
+<style lang="scss" scoped>
+.color1{
+  &::before{
+    content:'';
+    background:#8C634A;
+  }
+}
+.color2{
+  &::before{
+    content:'';
+    background:#3498db;
+  }
+}
+.color3{
+  &::before{
+    content:'';
+    background:#2ecc71;
+  }
+}
+.color4{
+  &::before{
+    content:'';
+    background:#9b59b6;
+  }
+}
+.color5{
+  &::before{
+    content:'';
+    background:#34495e;
+  }
+}
+.color6{
+  &::before{
+    content:'';
+    background:#f1c40f;
+  }
+}
+.color7{
+  &::before{
+    content:'';
+    background:#e67e22;
+  }
+}
+.color8{
+  &::before{
+    content:'';
+    background:#e74c3c;
+  }
+}
+.color9{
+  &::before{
+    content:'';
+    background:#f39c12;
+  }
+}
+.color10{
+  &::before{
+    content:'';
+    background:#c0392b;
+  }
+}
+.color11{
+  &::before{
+    content:'';
+    background:#bdc3c7;
+  }
+}
+.color12{
+  &::before{
+    content:'';
+    background:#95a5a6;
   }
 }
 </style>

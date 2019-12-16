@@ -1,4 +1,4 @@
-# blogs
+# gepres blogs
 **Es una PWA de blogs personalizado**
 
 [hosting en firebase](https://gepres-blogs.web.app/)
