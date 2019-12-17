@@ -9,13 +9,19 @@
         </v-col>
         <v-col class="content">
           <h3 class="headline mt-5" data-aos="zoom-in">Contactame...</h3>
+          <v-col cols="6" class="py-0 px-0">
+            <v-alert type="success" v-show="showMensaje" class="my-0">
+            Mensaje enviado, recargando pagina.
+          </v-alert>
+          </v-col>
           <v-row>
             <v-col cols="12" xs="12" sm="12" md="6">
-            <v-form  ref="form" v-model="valid" lazy-validation>
+            <v-form  ref="form" v-model="valid" :action="url" method="POST" @submit="enviar" lazy-validation>
               <v-row>
                 <v-col cols="12" xs="12"  sm="12" md="6" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                  <v-text-field
                    v-model="name"
+                   name="name"
                     label="Nombre"
                     outlined
                     hide-details
@@ -25,15 +31,17 @@
                 <v-col cols="12" xs="12" sm="12"  md="6" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-text-field
                     v-model="email"
+                    name="email"
                     label="Correo"
                     outlined
                     hide-details
-                    required
+                    requiredz
                   ></v-text-field>
                 </v-col>
                 <v-col cols="12" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-text-field
                     v-model="asunto"
+                    name="asunto"
                     label="Asunto"
                     outlined
                    hide-details
@@ -43,6 +51,7 @@
                 <v-col cols="12" data-aos="fade-right"  data-aos-easing="ease-in-sine">
                   <v-textarea
                     v-model="message"
+                    name="message"
                     label="Mensaje"
                     auto-grow
                     outlined
@@ -51,7 +60,7 @@
                   ></v-textarea>
                 </v-col>
                 <v-col cols="12" class="justify-end d-flex" data-aos="fade-right"  data-aos-easing="ease-in-sine">
-                  <v-btn outlined :disabled="!valid" class="btn-submit">Enviar</v-btn>
+                  <v-btn outlined type="submit" :disabled="!valid" class="btn-submit">Enviar</v-btn>
                 </v-col>
               </v-row>
             </v-form>
@@ -98,6 +107,28 @@
         email:'',
         asunto:'',
         message:'',
+        showMensaje:false
+      }
+    },
+    methods:{
+     enviar(e){
+       setTimeout(() => {
+        e.preventDefault();
+        this.name = '',
+        this.email = '',
+        this.asunto = '',
+        this.message = '',
+        this.showMensaje = true
+      }, 2000);
+      setTimeout(() => {
+        e.preventDefault();
+        window.location.reload()
+      }, 4000);
+      }
+    },
+    computed:{
+      url(){
+        return `${this.$store.state.baseURL}/api/send-email`
       }
     }
   }
