@@ -2,7 +2,7 @@
   <div>
     <Banner />
     <div class="banner">
-      <p data-aos="zoom-in" data-aos-delay="1000">No siempre consigues lo que queres, y eso es hermoso!!</p>
+      <p data-aos="zoom-in" data-aos-delay="1000">No siempre consigues lo que quieres, y eso es hermoso!!</p>
     </div>
     <v-container>
       <v-row>

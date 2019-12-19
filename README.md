@@ -1,6 +1,8 @@
 # gepres blogs
 **Es una PWA de blogs personalizado**
 
+
+[Dominio oficial](https://gepresblogs.com/)
 [hosting en firebase](https://gepres-blogs.web.app/)
 
 **Realizado:**
