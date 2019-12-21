@@ -16,7 +16,7 @@
             </div>
           </v-col>
           </v-col>
-          <v-col class="header-img" cols="auto" xs="12" sm="12" md="6" lg="6">
+          <v-col class="header-img" cols="11" xs="11" sm="11" md="6" lg="6">
             <img class="animated zoomIn delay-1s" :src="post.imageURL" alt="">
           </v-col>
         </v-row>
@@ -141,7 +141,7 @@ const moment = require('moment');
   height:340px;
   justify-content: space-between;
   @media screen and (max-width:900px){ 
-    height:600px;
+    height:auto;
   }
   &-container{
     margin-bottom: 2rem;
@@ -180,8 +180,12 @@ const moment = require('moment');
   &-img{
     position: relative;
     @media screen and (max-width:900px){ 
-      margin:0;
-      position: static;
+      width: 100%;
+      height: 0;
+      overflow: hidden;
+      margin-left: 1rem;
+      margin-top: 1rem;
+      padding-bottom: 56.25%;
     }
     & img{
     border-radius: 10px;
@@ -193,7 +197,7 @@ const moment = require('moment');
     object-fit: cover;
       @media screen and (max-width:900px){ 
         height: 80%;
-        position: static;
+        // position: static;
       }
       @media screen and (max-width:600px){ 
         height: 100%;
