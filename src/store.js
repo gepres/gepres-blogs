@@ -8,7 +8,7 @@ export default new Vuex.Store({
       blogs: [],
       views:[],
       categories:[],
-      baseURL: 'https://blogs-example.herokuapp.com',
+      baseURL: 'https://gepres-blogs-server.herokuapp.com',
       showAdmin:false,
       showLogin:true
     },
