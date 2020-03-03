@@ -4,9 +4,11 @@
     <div class="banner">
       <p data-aos="zoom-in" data-aos-delay="1000">No siempre consigues lo que quieres, y eso es hermoso!!</p>
     </div>
+    <!-- <h2 v-if="this.$store.state.loading">cargando</h2> -->
     <v-container>
       <v-row>
         <v-col class="content-post" cols="auto" xs="12" sm="12" md="8" lg="8">
+           <vue-loading v-if="this.$store.state.loading" type="bubbles" color="#2F1640" :size="{ width: '100px', height: '60px' }"></vue-loading>
           <Post v-for="item in reverseBlog" data-aos="fade-up" data-aos-delay="500" :key="item._id" :post="item" />
            <div class="justify-center d-flex">
              <v-btn large class="blogsMore" to="/blogs" >Más blogs</v-btn>
@@ -24,10 +26,15 @@
 import Banner from '@/components/Banner';
 import Post from '@/components/Post';
 import SectionLateral from '@/components/SectionLateral';
+import { VueLoading } from 'vue-loading-template'
 import {mapState} from 'vuex';
 export default {
   name:'home',
-  components: {Banner, Post, SectionLateral},
+  components: {Banner, Post, SectionLateral,VueLoading},
+  data(){
+    return{
+    }
+  },
   created(){
     this.$store.dispatch('cargarDatos')
   },

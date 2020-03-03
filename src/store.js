@@ -10,7 +10,8 @@ export default new Vuex.Store({
       categories:[],
       baseURL: 'https://gepres-blogs-server.herokuapp.com',
       showAdmin:false,
-      showLogin:true
+      showLogin:true,
+      loading: true
     },
     getters: {
       reverseBlog: state => {
@@ -39,6 +40,7 @@ export default new Vuex.Store({
         await Vue.axios.get(`${this.state.baseURL}/api/blogs/show`)
           .then(res => {   
             commit('resultadoBlogs', res.data)
+            this.state.loading = false
           })
       },
       async cargarDatosViews({
