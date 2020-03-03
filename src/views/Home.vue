@@ -8,7 +8,9 @@
     <v-container>
       <v-row>
         <v-col class="content-post" cols="auto" xs="12" sm="12" md="8" lg="8">
-           <vue-loading v-if="this.$store.state.loading" type="bubbles" color="#2F1640" :size="{ width: '100px', height: '60px' }"></vue-loading>
+          <div style="margin:0 0 1.5rem;">
+            <vue-loading v-if="this.$store.state.loading" type="bubbles" color="#2F1640" :size="{ width: '100px', height: '60px' }"></vue-loading>
+          </div>
           <Post v-for="item in reverseBlog" data-aos="fade-up" data-aos-delay="500" :key="item._id" :post="item" />
            <div class="justify-center d-flex">
              <v-btn large class="blogsMore" to="/blogs" >Más blogs</v-btn>
